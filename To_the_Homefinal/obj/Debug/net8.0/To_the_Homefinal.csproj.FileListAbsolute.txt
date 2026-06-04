@@ -1,0 +1,14 @@
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\bin\Debug\net8.0\To_the_Homefinal.exe
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\bin\Debug\net8.0\To_the_Homefinal.deps.json
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\bin\Debug\net8.0\To_the_Homefinal.runtimeconfig.json
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\bin\Debug\net8.0\To_the_Homefinal.dll
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\bin\Debug\net8.0\To_the_Homefinal.pdb
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\obj\Debug\net8.0\To_the_Homefinal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\obj\Debug\net8.0\To_the_Homefinal.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\obj\Debug\net8.0\To_the_Homefinal.AssemblyInfo.cs
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\obj\Debug\net8.0\To_the_Homefinal.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\obj\Debug\net8.0\To_the_Homefinal.dll
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\obj\Debug\net8.0\refint\To_the_Homefinal.dll
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\obj\Debug\net8.0\To_the_Homefinal.pdb
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\obj\Debug\net8.0\To_the_Homefinal.genruntimeconfig.cache
+C:\Users\admin\Desktop\code class\c#\To_the_Homefinal\To_the_Homefinal\obj\Debug\net8.0\ref\To_the_Homefinal.dll
